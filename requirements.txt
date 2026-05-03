@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+ollama
+faiss-cpu
+pypdf
+python-docx
+pandas
+openpyxl
+python-dotenv
+numpy
+mysql-connector-python
